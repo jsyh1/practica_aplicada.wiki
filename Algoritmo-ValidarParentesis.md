@@ -2,37 +2,57 @@ Algoritmo ValidarParentesis
 	
 	Definir expresion, caracter Como Cadena
 	Definir abiertos, cerrados, i Como Entero
+	Definir valido Como Logico
+	
+	Escribir "Ingrese una expresion con parentesis:"
+	Leer expresion
 	
 	abiertos <- 0
 	cerrados <- 0
-	
-	Escribir "Ingrese una expresion:"
-	Leer expresion
+	valido <- Verdadero
 	
 	Para i <- 1 Hasta Longitud(expresion) Hacer
 		
 		caracter <- Subcadena(expresion, i, i)
 		
 		Si caracter = "(" Entonces
+			
 			abiertos <- abiertos + 1
+			
 		FinSi
 		
 		Si caracter = ")" Entonces
+			
 			cerrados <- cerrados + 1
+			
+			Si cerrados > abiertos Entonces
+				
+				Escribir "Error: se encontro un parentesis de cierre sin un parentesis de apertura correspondiente."
+				valido <- Falso
+				
+			FinSi
+			
 		FinSi
 		
 	FinPara
 	
-	Si abiertos > cerrados Entonces
+	Si valido Entonces
 		
-		Escribir "Existe un parentesis abierto disponible."
+		Si abiertos > cerrados Entonces
+			
+			Escribir "Error: existen ", abiertos - cerrados, " parentesis de apertura sin cerrar."
+			valido <- Falso
+			
+		FinSi
 		
-	SiNo
+	FinSi
+	
+	Si valido Entonces
 		
-		Escribir "No existe un parentesis abierto disponible."
+		Escribir "Los parentesis son validos y estan correctamente balanceados."
 		
 	FinSi
 	
 FinAlgoritmo
 
-<img width="397" height="503" alt="image" src="https://github.com/user-attachments/assets/db671804-ea37-45f5-ba0f-83be6bacf6fe" />
+<img width="398" height="643" alt="image" src="https://github.com/user-attachments/assets/958d27e5-6ae2-4094-b972-104034bbe8bd" />
