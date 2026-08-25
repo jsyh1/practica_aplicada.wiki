@@ -1,39 +1,60 @@
 Algoritmo SeleccionarOperador
 	
-	Definir opcion Como Entero
-	Definir operador Como Cadena
+	Definir expresion, operador, ultimoElemento Como Cadena
+	Definir valido Como Logico
 	
-	Escribir "Seleccione un operador:"
-	Escribir "1. +"
-	Escribir "2. -"
-	Escribir "3. *"
-	Escribir "4. /"
+	expresion <- "5"
+	valido <- Falso
 	
-	Leer opcion
-	
-	Segun opcion Hacer
+	Mientras NO valido Hacer
 		
-		1:
-			operador <- "+"
-			Escribir "Operador seleccionado: ", operador
+		Escribir "Expresion actual: ", expresion
+		Escribir "Ingrese un operador (+, -, *, /):"
+		Leer operador
+		
+		Si expresion = "" Entonces
 			
-		2:
-			operador <- "-"
-			Escribir "Operador seleccionado: ", operador
+			Escribir "Error: no puede ingresar un operador porque la expresion esta vacia."
 			
-		3:
-			operador <- "*"
-			Escribir "Operador seleccionado: ", operador
+		SiNo
 			
-		4:
-			operador <- "/"
-			Escribir "Operador seleccionado: ", operador
+			Si operador <> "+" Y operador <> "-" Y operador <> "*" Y operador <> "/" Entonces
+				
+				Escribir "Error: operador no valido."
+				Escribir "Solo se permiten +, -, * y /."
+				
+			SiNo
+				
+				ultimoElemento <- Subcadena(expresion, Longitud(expresion), Longitud(expresion))
+				
+				Si ultimoElemento = "+" O ultimoElemento = "-" O ultimoElemento = "*" O ultimoElemento = "/" Entonces
+					
+					Escribir "Error: no se pueden ingresar dos operadores consecutivos."
+					
+				SiNo
+					
+					Si ultimoElemento = "(" Entonces
+						
+						Escribir "Error: no puede colocar un operador inmediatamente despues de un parentesis de apertura."
+						
+					SiNo
+						
+						expresion <- expresion + operador
+						valido <- Verdadero
+						
+						Escribir "Operador agregado correctamente."
+						Escribir "Expresion actual: ", expresion
+						
+					FinSi
+					
+				FinSi
+				
+			FinSi
 			
-		De Otro Modo:
-			Escribir "Opcion invalida."
-			
-	FinSegun
+		FinSi
+		
+	FinMientras
 	
 FinAlgoritmo
 
-<img width="879" height="434" alt="image" src="https://github.com/user-attachments/assets/4a46376a-4e94-45a4-932c-560e42ab3043" />
+<img width="843" height="585" alt="image" src="https://github.com/user-attachments/assets/c6c87caf-9a24-4b53-9533-39e5703b548d" />
