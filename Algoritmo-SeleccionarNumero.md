@@ -1,59 +1,30 @@
 Algoritmo SeleccionarNumero
 	
-	Definir digitos Como Cadena
-	Dimension digitos[4]
+	Definir numero Como Entero
+	Definir valido Como Logico
 	
-	Definir usados Como Logico
-	Dimension usados[4]
+	valido <- Falso
 	
-	Definir expresion Como Cadena
-	Definir indice, i Como Entero
-	
-	digitos[1] <- "2"
-	digitos[2] <- "8"
-	digitos[3] <- "9"
-	digitos[4] <- "9"
-	
-	Para i <- 1 Hasta 4 Hacer
-		usados[i] <- Falso
-	FinPara
-	
-	expresion <- ""
-	
-	Escribir "Seleccione un numero:"
-	
-	Para i <- 1 Hasta 4 Hacer
+	Mientras NO valido Hacer
 		
-		Si usados[i] = Falso Entonces
-			Escribir i, ". ", digitos[i]
-		FinSi
+		Escribir "Ingrese un numero entre 1 y 10:"
+		Leer numero
 		
-	FinPara
-	
-	Leer indice
-	
-	Si indice >= 1 Y indice <= 4 Entonces
-		
-		Si usados[indice] = Falso Entonces
+		Si numero >= 1 Y numero <= 10 Entonces
 			
-			expresion <- expresion + digitos[indice]
-			usados[indice] <- Verdadero
+			valido <- Verdadero
 			
-			Escribir "Numero agregado correctamente."
-			Escribir "Expresion: ", expresion
+			Escribir "Numero seleccionado correctamente: ", numero
 			
 		SiNo
 			
-			Escribir "Ese numero ya fue utilizado."
+			Escribir "Error: el numero ", numero, " no es valido."
+			Escribir "Solo se permiten valores entre 1 y 10."
 			
 		FinSi
 		
-	SiNo
-		
-		Escribir "Numero invalido."
-		
-	FinSi
+	FinMientras
 	
 FinAlgoritmo
 
-<img width="451" height="648" alt="image" src="https://github.com/user-attachments/assets/2c894cb8-7290-47a3-9421-c806ec4120b2" />
+<img width="537" height="498" alt="image" src="https://github.com/user-attachments/assets/049e88c3-de0c-4681-8039-1a3dde44af31" />
