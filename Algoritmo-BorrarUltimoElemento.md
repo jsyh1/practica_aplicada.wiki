@@ -1,24 +1,47 @@
 Algoritmo BorrarUltimoElemento
 	
-	Definir expresion Como Cadena
+	Definir expresion, ultimoCaracter, penultimoCaracter Como Cadena
+	Definir longitudExpresion Como Entero
 	
 	Escribir "Ingrese la expresion:"
 	Leer expresion
 	
-	Si Longitud(expresion) > 0 Entonces
+	longitudExpresion <- Longitud(expresion)
+	
+	Si longitudExpresion = 0 Entonces
 		
-		expresion <- Subcadena(expresion, 1, Longitud(expresion) - 1)
-		
-		Escribir "Ultimo elemento eliminado."
+		Escribir "Error: no hay elementos para eliminar."
+		Escribir "La expresion ya se encuentra vacia."
 		
 	SiNo
 		
-		Escribir "No hay elementos para borrar."
+		ultimoCaracter <- Subcadena(expresion, longitudExpresion, longitudExpresion)
+		
+		Si longitudExpresion >= 2 Entonces
+			
+			penultimoCaracter <- Subcadena(expresion, longitudExpresion - 1, longitudExpresion - 1)
+			
+			Si ultimoCaracter = "0" Y penultimoCaracter = "1" Entonces
+				
+				expresion <- Subcadena(expresion, 1, longitudExpresion - 2)
+				
+			SiNo
+				
+				expresion <- Subcadena(expresion, 1, longitudExpresion - 1)
+				
+			FinSi
+			
+		SiNo
+			
+			expresion <- ""
+			
+		FinSi
+		
+		Escribir "Ultimo elemento eliminado correctamente."
+		Escribir "Expresion actual: ", expresion
 		
 	FinSi
 	
-	Escribir "Expresion actual: ", expresion
-	
 FinAlgoritmo
 
-<img width="691" height="496" alt="image" src="https://github.com/user-attachments/assets/7831d8ed-405c-477a-a005-27b50d4fde2a" />
+<img width="847" height="564" alt="image" src="https://github.com/user-attachments/assets/3fcfcbd7-6a5b-46ba-b772-a730219ba992" />
