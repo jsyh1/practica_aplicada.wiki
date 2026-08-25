@@ -2,25 +2,19 @@ Algoritmo IndicadorProgresoJuego
 	
 	Definir progresoActual, totalActividades Como Entero
 	
-	// Al iniciar el juego se muestra el indicador de progreso
-	progresoActual <- 0
 	totalActividades <- 10
+	progresoActual <- 0
 	
-	Escribir "Progreso: ", progresoActual, "/", totalActividades
-	
-	// Simulación del avance en las actividades
-	Mientras progresoActual < totalActividades Hacer
+	Si totalActividades <= 0 Entonces
 		
-		Escribir "Presione una tecla para completar la siguiente actividad"
-		Esperar Tecla
+		Escribir "Error: el total de actividades no esta disponible o no es valido."
 		
-		progresoActual <- progresoActual + 1
+	SiNo
 		
-		// Mostrar el avance actual y el total de actividades
 		Escribir "Progreso: ", progresoActual, "/", totalActividades
 		
-	FinMientras
+	FinSi
 	
 FinAlgoritmo
 
-<img width="452" height="625" alt="image" src="https://github.com/user-attachments/assets/7a59c914-83e9-49fc-8f95-e66227d0b53d" />
+<img width="682" height="407" alt="image" src="https://github.com/user-attachments/assets/6771dc10-5e1a-4a53-9769-c641858224c6" />
