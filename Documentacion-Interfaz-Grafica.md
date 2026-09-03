@@ -21,8 +21,7 @@ La especificación cubre la pantalla principal de juego ("Reto de hoy"), incluye
 ---
 
 ## 2. Vista general de la interfaz
-
-<img width="592" height="829" alt="image" src="https://github.com/user-attachments/assets/8d9e4677-a75d-4737-9505-fb65363b9b2e" />
+<img width="592" height="829" alt="image" src="https://github.com/user-attachments/assets/d70ec641-1f13-403e-9059-939f30822909" />
 
 ---
 
