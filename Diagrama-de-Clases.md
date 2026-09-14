@@ -1,1 +1,2 @@
-<img width="757" height="971" alt="image" src="https://github.com/user-attachments/assets/16d62da1-d24d-433b-b374-0370a79367f4" />
+
+<img width="948" height="1049" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/f231ac66-7744-4961-92e9-98d5112362a7" />
