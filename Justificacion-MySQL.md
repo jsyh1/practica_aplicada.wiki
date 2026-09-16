@@ -7,7 +7,6 @@ El sistema requiere una base de datos que permita almacenar y consultar de forma
 - **Modelo relacional maduro**: permite representar entidades y sus relaciones mediante tablas, claves primarias y foráneas, lo cual encaja directamente con el diseño de clases del dominio (por ejemplo, la relación entre una partida y su puntaje).
 - **Motor de almacenamiento InnoDB**: soporta transacciones ACID, claves foráneas y bloqueo a nivel de fila, necesario para operaciones de lectura/escritura concurrentes sin corromper datos.
 - **Tipos de datos ajustados al dominio**: tipos numéricos, de fecha/hora y de texto que cubren los campos típicos de la aplicación (puntajes, fechas de partida, identificadores).
-- **Lenguaje SQL estándar**: facilita la integración mediante JDBC desde Java sin necesidad de un ORM complejo, lo cual es adecuado para el alcance actual del proyecto.
 - **Amplia adopción y documentación**: al ser una de las bases de datos relacionales más usadas, existe abundante documentación, controladores JDBC estables y soporte de la comunidad.
 
 ---
@@ -35,7 +34,6 @@ Se seleccionó MySQL frente a otras alternativas por las siguientes razones téc
 
 **Limitaciones generales de MySQL a tener en cuenta:**
 - Menor soporte nativo para tipos de datos semiestructurados en comparación con PostgreSQL.
-- Algunas funcionalidades avanzadas (por ejemplo, ciertas funciones de ventana o tipos avanzados) llegaron más tarde que en otros motores.
 - En escenarios de escritura muy intensiva y alta concurrencia a gran escala, otros motores pueden ofrecer mejor rendimiento sin ajuste adicional.
 
 ---
