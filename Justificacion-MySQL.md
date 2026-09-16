@@ -42,7 +42,6 @@ Se seleccionó MySQL frente a otras alternativas por las siguientes razones téc
 
 ## 4. Compatibilidad con las tecnologías utilizadas en el proyecto
 
-- **Java + JDBC**: MySQL cuenta con el driver oficial `mysql-connector-j`, compatible con `java.sql.Connection`, que es el tipo de retorno ya definido en la clase `db.conectar()`.
 - **JavaFX**: al ser la conexión gestionada desde una clase de servicio independiente (`co.edu.poli.servicios.db`), no existe acoplamiento entre el motor de base de datos y la capa de presentación; JavaFX simplemente consume los datos ya procesados por el modelo.
 - **Maven**: el driver de MySQL se integra como una dependencia estándar en el `pom.xml`, sin necesidad de configuración adicional fuera del archivo de propiedades del proyecto.
 - **Arquitectura en capas del proyecto**: al seguir el patrón MVC, la conexión a MySQL queda encapsulada en la capa de servicios/DAO (`db`, `DaoScoreImplementado`), sin exponer detalles de persistencia al controlador ni a la vista.
@@ -63,7 +62,6 @@ Se seleccionó MySQL frente a otras alternativas por las siguientes razones téc
 
 **Integridad**
 - Uso de claves primarias y foráneas para mantener la consistencia entre entidades relacionadas.
-- Transacciones (`commit`/`rollback`) para operaciones que impliquen múltiples escrituras relacionadas, evitando estados inconsistentes.
 - Restricciones (`NOT NULL`, `UNIQUE`) para reforzar reglas de negocio directamente en el esquema.
 
 **Escalabilidad**
