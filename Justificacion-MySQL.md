@@ -5,7 +5,6 @@
 El sistema requiere una base de datos que permita almacenar y consultar de forma estructurada la información generada por la aplicación (por ejemplo, puntajes, partidas, y en general entidades con relaciones bien definidas entre sí). MySQL ofrece las siguientes características alineadas con esas necesidades:
 
 - **Modelo relacional maduro**: permite representar entidades y sus relaciones mediante tablas, claves primarias y foráneas, lo cual encaja directamente con el diseño de clases del dominio (por ejemplo, la relación entre una partida y su puntaje).
-- **Motor de almacenamiento InnoDB**: soporta transacciones ACID, claves foráneas y bloqueo a nivel de fila, necesario para operaciones de lectura/escritura concurrentes sin corromper datos.
 - **Tipos de datos ajustados al dominio**: tipos numéricos, de fecha/hora y de texto que cubren los campos típicos de la aplicación (puntajes, fechas de partida, identificadores).
 - **Amplia adopción y documentación**: al ser una de las bases de datos relacionales más usadas, existe abundante documentación, controladores JDBC estables y soporte de la comunidad.
 
