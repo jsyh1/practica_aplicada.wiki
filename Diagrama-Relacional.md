@@ -2,6 +2,5 @@
 
 
 
-#1 codigo
-[Ten.sql](https://github.com/user-attachments/files/32291105/Ten.sql)
+codigo
 [Ten.sql](https://github.com/user-attachments/files/32291109/Ten.sql)
