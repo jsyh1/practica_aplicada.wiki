@@ -1,9 +1,5 @@
 # Justificación del uso de MySQL para la persistencia de información
 
-**Historia de usuario:** Como desarrollador quiero documentar por qué utilizar MySQL para la persistencia de información, debido a su compatibilidad con la arquitectura, soporte relacional, integridad de datos y capacidad para gestionar los datos requeridos por la aplicación.
-
----
-
 ## 1. Características de MySQL relacionadas con las necesidades del sistema
 
 El sistema requiere una base de datos que permita almacenar y consultar de forma estructurada la información generada por la aplicación (por ejemplo, puntajes, partidas, y en general entidades con relaciones bien definidas entre sí). MySQL ofrece las siguientes características alineadas con esas necesidades:
@@ -84,8 +80,4 @@ Se seleccionó MySQL frente a otras alternativas por las siguientes razones téc
 - Java SE Documentation, *JDBC API* — https://docs.oracle.com/javase/tutorial/jdbc/
 - OWASP, *SQL Injection Prevention Cheat Sheet* — https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 
----
 
-## Resumen de decisión
-
-Se decide utilizar **MySQL** como motor de base de datos para la persistencia de información del proyecto, dado que cubre los requisitos de integridad, relación estructurada de datos y compatibilidad tecnológica con Java/JDBC, sin incurrir en costos de licenciamiento ni en una complejidad operativa que exceda el alcance académico del proyecto.
