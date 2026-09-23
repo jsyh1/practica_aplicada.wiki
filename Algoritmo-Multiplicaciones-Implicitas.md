@@ -40,9 +40,10 @@ Proceso MultiplicacionImplicita
 	Escribir "Expresión con multiplicación explícita: ", resultado
 	
 FinProceso
-
 SubProceso resultado <- EsDigito(caracter)
 	Definir resultado Como Logico
 	Definir car Como Caracter
 	resultado <- caracter >= "0" Y caracter <= "9"
 FinSubProceso
+
+<img width="1589" height="1281" alt="image" src="https://github.com/user-attachments/assets/28e73580-cd1d-40b3-ae0e-64ee96776277" />
