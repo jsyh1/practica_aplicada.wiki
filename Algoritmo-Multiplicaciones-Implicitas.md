@@ -1,0 +1,48 @@
+Proceso MultiplicacionImplicita
+
+	Definir expresion, resultado Como Cadena
+	Definir i, longitud Como Entero
+	Definir caracterActual, caracterSiguiente Como Caracter
+
+	Escribir "Ingrese la expresión:"
+	Leer expresion
+
+	resultado <- ""
+	longitud <- Longitud(expresion)
+
+	Para i <- 1 Hasta longitud Con Paso 1
+
+		caracterActual <- SubCadena(expresion, i, i)
+		resultado <- resultado + caracterActual
+
+		Si i < longitud Entonces
+
+			caracterSiguiente <- SubCadena(expresion, i + 1, i + 1)
+
+			Si (EsDigito(caracterActual) O caracterActual = ")") Y caracterSiguiente = "(" Entonces
+
+				resultado <- resultado + "*"
+
+			SiNo
+
+				Si caracterActual = ")" Y EsDigito(caracterSiguiente) Entonces
+
+					resultado <- resultado + "*"
+
+				FinSi
+
+			FinSi
+
+		FinSi
+
+	FinPara
+
+	Escribir "Expresión con multiplicación explícita: ", resultado
+
+FinProceso
+
+SubProceso resultado <- EsDigito(caracter)
+	Definir resultado Como Logico
+	Definir caracter Como Caracter
+	resultado <- caracter >= "0" Y caracter <= "9"
+FinSubProceso
