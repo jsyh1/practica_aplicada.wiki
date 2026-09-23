@@ -46,4 +46,4 @@ SubProceso resultado <- EsDigito(caracter)
 	resultado <- caracter >= "0" Y caracter <= "9"
 FinSubProceso
 
-<img width="1289" height="900" alt="image" src="https://github.com/user-attachments/assets/28e73580-cd1d-40b3-ae0e-64ee96776277" />
+<img width="1000" height="700" alt="image" src="https://github.com/user-attachments/assets/28e73580-cd1d-40b3-ae0e-64ee96776277" />
