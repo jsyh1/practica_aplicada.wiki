@@ -1,4 +1,5 @@
 <img width="1080" height="881" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/1cb9bcbd-a8a2-4685-8aec-543206ac0fa3" />
+<img width="1080" height="881" alt="Diagrama sin título-Página-1 drawio" src="https://github.com/user-attachments/assets/404308fe-6ccb-4f1a-9fe1-7b83ebf9807c" />
 
 
 @startuml
