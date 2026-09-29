@@ -1,7 +1,6 @@
 <img width="948" height="1049" alt="Diagrama sin título drawio (2)" src="https://github.com/user-attachments/assets/8c3cca36-37ad-43b0-8350-f4c27dd85f9b" />
+<img width="1580" height="1481" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/1cb9bcbd-a8a2-4685-8aec-543206ac0fa3" />
 
-
-<img width="325" height="502" alt="image" src="https://github.com/user-attachments/assets/4173aa63-0038-4e4d-a17a-3f1b4ad4e24e" />
 
 @startuml
 
