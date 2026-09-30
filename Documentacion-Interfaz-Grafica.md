@@ -30,6 +30,10 @@ La especificación cubre la pantalla principal de juego ("Reto de hoy"), incluye
 ### Interfaz de Consulta de partidas
 <img width="600" height="825" alt="image" src="https://github.com/user-attachments/assets/3f2adbdb-d16b-4254-96c3-4786907be3bb" />
 
+### Interfaz Regla de juego
+<img width="600" height="825" alt="image" src="https://github.com/user-attachments/assets/3a0637c4-cbb0-48bf-9460-31f25ec5c22e" />
+
+
 ---
 
 ## 3. Consideraciones y justificación de diseño
