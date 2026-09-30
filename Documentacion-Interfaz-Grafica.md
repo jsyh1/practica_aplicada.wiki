@@ -28,7 +28,7 @@ La especificación cubre la pantalla principal de juego ("Reto de hoy"), incluye
 <img width="590" height="820" alt="image" src="https://github.com/user-attachments/assets/ee43708e-4bdd-4dc9-ae55-7513beace6ef" />
 
 ### Interfaz de Consulta de partidas
-<img width="610" height="837" alt="image" src="https://github.com/user-attachments/assets/3f2adbdb-d16b-4254-96c3-4786907be3bb" />
+<img width="600" height="825" alt="image" src="https://github.com/user-attachments/assets/3f2adbdb-d16b-4254-96c3-4786907be3bb" />
 
 ---
 
