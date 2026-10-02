@@ -1,4 +1,3 @@
-# Sistema de generación de ayuda
 
 El sistema de ayuda de **All Ten** permitirá generar y mostrar automáticamente **10 expresiones válidas**, correspondientes a los resultados del **1 al 10**.
 
