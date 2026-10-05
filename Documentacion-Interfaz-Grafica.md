@@ -65,7 +65,7 @@ La distribución busca mantener todos los elementos necesarios para resolver el 
 
 ## 2.2 Menú principal
 
-<img width="590" height="820" alt="Menú principal" src="https://github.com/user-attachments/assets/ee43708e-4bdd-4dc9-ae55-7513beace6ef" />
+<img width="590" height="820" alt="image" src="https://github.com/user-attachments/assets/7f5a81e4-32bd-4d38-97d4-e06ed861ae32" />
 
 El menú se accede mediante el botón representado por el icono **☰** ubicado en la pantalla principal.
 
