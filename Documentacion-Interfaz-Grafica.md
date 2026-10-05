@@ -83,8 +83,8 @@ Esta organización permite separar las acciones principales del juego de las fun
 ---
 
 ## 2.3 Consulta de partidas
+<img width="600" height="825" alt="image" src="https://github.com/user-attachments/assets/2acd6da3-dd58-484a-8980-d0b3c6dff6ce" />
 
-<img width="600" height="825" alt="Consulta de partidas" src="https://github.com/user-attachments/assets/3f2adbdb-d16b-4254-96c3-4786907be3bb" />
 
 La interfaz **Consulta de Partidas** permite visualizar información correspondiente a partidas realizadas anteriormente.
 
