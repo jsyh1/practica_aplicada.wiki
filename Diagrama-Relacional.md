@@ -1,4 +1,3 @@
-<img width="653" height="229" alt="image" src="https://github.com/user-attachments/assets/ef0d076e-d462-4c12-b91e-0b4d3830d1a5" />
-
+<img width="343" height="359" alt="image" src="https://github.com/user-attachments/assets/f1010632-ffdd-4a21-a5af-429fd7355961" />
 
 [allten.sql](https://github.com/user-attachments/files/33567707/allten.sql)
