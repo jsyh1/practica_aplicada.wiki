@@ -2,3 +2,8 @@
 
 
 [allten.sql](https://github.com/user-attachments/files/34192107/allten.sql)
+
+
+DB_URL= jdbc:mysql://3xryxRByx76wChH.root:uweKYMtWelo94vft@gateway01.ap-northeast-1.prod.aws.tidbcloud.com:4000/allten?sslMode=VERIFY_IDENTITY
+DB_USER =3xryxRByx76wChH.root
+DB_PASSWORD= uweKYMtWelo94vft
